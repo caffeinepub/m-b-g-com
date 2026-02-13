@@ -1,0 +1,90 @@
+{
+  "kind": "build_request",
+  "title": "Version 3: Re-add Jobs page with government listings and official apply links",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-23",
+      "text": "Re-enable the /jobs route so it renders a real Jobs page instead of redirecting to the Home page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "In Version 3, add a Jobs page and include government jobs with links to the official websites for applying.”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visiting /jobs in the browser renders the Jobs page UI (no redirect to /).",
+        "No console errors are introduced by the routing change."
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "text": "Add a “Jobs” navigation link back into the site-wide header and footer quick links that routes to /jobs.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "In Version 3, add a Jobs page and include government jobs with links to the official websites for applying.”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The header navigation includes a “Jobs” link that navigates to /jobs on desktop and mobile menus.",
+        "The footer “Quick Links” section includes a “Jobs” link that navigates to /jobs."
+      ]
+    },
+    {
+      "id": "REQ-25",
+      "text": "Implement the Jobs page UI to display a list of government job postings in a professional card layout, where each posting includes an “Apply Now” link that goes to that job’s official application/source website URL.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "In Version 3, add a Jobs page and include government jobs with links to the official websites for applying.”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The Jobs page shows multiple government job listings (not an empty/blank page).",
+        "Each job card includes an “Apply Now” link/button.",
+        "Each “Apply Now” link points to an official source URL (a real external link, not an internal route) and opens without breaking the app."
+      ]
+    },
+    {
+      "id": "REQ-26",
+      "text": "Update the Home page calls-to-action (if needed) so users can discover and navigate to the Jobs page from the Home page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "In Version 3, add a Jobs page and include government jobs with links to the official websites for applying.”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The Home page includes at least one clear CTA that navigates to /jobs.",
+        "All user-facing text added or modified for this change is in English."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (read-only).",
+    "Do not modify immutable hook files: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx.",
+    "Keep the backend as a single Motoko actor (no new backend services)."
+  ],
+  "nonGoals": [
+    "Do not add third-party authentication providers (only Internet Identity is supported).",
+    "Do not add external databases or external job APIs as part of this change (use in-app/static data unless a backend feed is explicitly requested later).",
+    "Do not change the existing site branding (PakGovtJobsDaily.com) or the overall design system unless required for the Jobs page integration."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

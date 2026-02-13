@@ -1,0 +1,83 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Version 3: Jobs page route, navigation links, and government listings UI",
+  "requirements": [
+    {
+      "id": "REQ-23",
+      "summary": "Re-enable the /jobs route so it renders the Jobs page instead of redirecting to Home.",
+      "acceptanceCriteria": [
+        "Visiting /jobs in the browser renders the Jobs page UI (no redirect to /).",
+        "No console errors are introduced by the routing change."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update TanStack Router route configuration to render the real JobsPage component at path \"/jobs\" (remove the Navigate redirect). Ensure the route tree remains valid and no console errors occur when navigating. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/JobsPage.tsx",
+          "operation": "modify",
+          "description": "Implement a real JobsPage React component export (currently empty/placeholder) so the /jobs route can render without runtime errors. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "summary": "Add a Jobs link to the site-wide header (desktop + mobile) and footer Quick Links that routes to /jobs.",
+      "acceptanceCriteria": [
+        "The header navigation includes a “Jobs” link that navigates to /jobs on desktop and mobile menus.",
+        "The footer “Quick Links” section includes a “Jobs” link that navigates to /jobs."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SiteHeader.tsx",
+          "operation": "modify",
+          "description": "Add \"/jobs\" to the header navLinks array so it appears in both desktop navigation and the mobile menu. Ensure active-state styling works consistently for the Jobs link. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/SiteFooter.tsx",
+          "operation": "modify",
+          "description": "Add a \"Jobs\" item to the footer \"Quick Links\" section using the existing router Link component pointing to \"/jobs\". Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-25",
+      "summary": "Build the Jobs page UI to show multiple government job postings as professional cards, each with an external official “Apply Now” link.",
+      "acceptanceCriteria": [
+        "The Jobs page shows multiple government job listings (not an empty/blank page).",
+        "Each job card includes an “Apply Now” link/button.",
+        "Each “Apply Now” link points to an official source URL (a real external link, not an internal route) and opens without breaking the app."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/JobsPage.tsx",
+          "operation": "modify",
+          "description": "Implement the Jobs page content: define an in-file static list of multiple government job postings (no external APIs), render them in a professional card layout, and include an external \"Apply Now\" action per card linking to the job’s official source website (open in new tab with safe rel attributes). Use shadcn-ui components (e.g., Card, Button, Badge if available) to match the design system; do not edit files under frontend/src/components/ui. Also set page metadata via usePageMeta. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/JobsPage.tsx",
+          "operation": "modify",
+          "description": "Add basic client-side safeguards for outbound links (e.g., ensure URLs are treated as external anchors, not router links) so clicking \"Apply Now\" never breaks SPA navigation. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-26",
+      "summary": "Update the Home page CTAs so users can discover and navigate to the Jobs page from Home.",
+      "acceptanceCriteria": [
+        "The Home page includes at least one clear CTA that navigates to /jobs.",
+        "All user-facing text added or modified for this change is in English."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Add at least one prominent Home page call-to-action that navigates to \"/jobs\" (e.g., a primary button in the hero section or an additional CTA section) while keeping all added/modified user-facing text in English and maintaining existing branding/design. Use existing Button + router Link patterns (and shadcn-ui Button) without modifying any read-only ui component files. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

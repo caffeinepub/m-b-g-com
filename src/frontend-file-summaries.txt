@@ -1,0 +1,18 @@
+{
+  "frontend/src/App.tsx": "Main application router with routes for Home, Jobs, About, Contact, and Privacy pages using TanStack Router with SiteLayout wrapper.",
+  "frontend/src/components/SiteLayout.tsx": "Layout wrapper component that composes the site header, main content area with router outlet, and footer for consistent structure across all pages.",
+  "frontend/src/components/SiteHeader.tsx": "Responsive navigation header with PakGovtJobsDaily.com branding, logo, and navigation links including Jobs link for both desktop and mobile menus.",
+  "frontend/src/components/SiteFooter.tsx": "Site-wide footer with PakGovtJobsDaily.com branding, quick links including Jobs, contact information, and Caffeine.ai attribution with UTM tracking.",
+  "frontend/src/pages/HomePage.tsx": "Home page featuring hero section with Browse Jobs CTA, four feature icons, dedicated jobs exploration section, and contact call-to-action.",
+  "frontend/src/pages/ServicesPage.tsx": "Services page displaying the five service offerings (Bulk Sales, Secure Transfer, Fast Processing, Payment Handling, Customer Support) as detailed cards with icons and descriptions.",
+  "frontend/src/pages/AboutPage.tsx": "About page with two-column responsive layout featuring illustration, mission statement with bullet points, and three icon highlights for Verified Information, Daily Updates, and Mobile Friendly.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with form (Name, Email, Subject, Message) that submits to backend, sidebar with email and WhatsApp contact details, and success/error state handling.",
+  "frontend/src/index.css": "Global styles with royal blue (#1D4ED8) primary color, Poppins/Roboto typography, and OKLCH color system supporting light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with Poppins and Roboto font families, royal blue color tokens, and consistent design utilities for modern professional look.",
+  "frontend/index.html": "HTML entry point with SEO-friendly title and meta description for PakGovtJobsDaily.com, including Google Fonts preconnect for Poppins and Roboto.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as the backend has no methods and all content is static client-side rendering.",
+  "frontend/src/pages/JobsPage.tsx": "Jobs listing page displaying 10 government job postings with department, location, deadline, and external Apply Now links to official government websites.",
+  "frontend/src/pages/PrivacyPage.tsx": "Privacy Policy page with SEO-friendly heading structure (H1 and multiple H2 sections) covering data collection, usage, security, and user rights.",
+  "frontend/src/hooks/useContactSubmission.ts": "Custom React hook managing contact form submission to backend actor with loading, success, and error states.",
+  "frontend/src/hooks/usePageMeta.ts": "Lightweight hook for setting document title and meta description dynamically per route for SEO optimization."
+}

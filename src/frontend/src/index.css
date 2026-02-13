@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Royal Blue Primary Color (#1D4ED8) */
+    --primary: oklch(0.52 0.20 264);
+    --primary-foreground: oklch(0.98 0.01 264);
+
+    /* Secondary - Lighter Blue */
+    --secondary: oklch(0.88 0.08 264);
+    --secondary-foreground: oklch(0.25 0.08 264);
+
+    /* Accent - Royal Blue Variant */
+    --accent: oklch(0.92 0.05 264);
+    --accent-foreground: oklch(0.30 0.12 264);
+
+    /* Muted - Light Gray (#F3F4F6) */
+    --muted: oklch(0.96 0.01 264);
+    --muted-foreground: oklch(0.50 0.02 264);
+
+    /* Background - White */
+    --background: oklch(1.00 0 0);
+    --foreground: oklch(0.15 0.01 264);
+
+    /* Card */
+    --card: oklch(1.00 0 0);
+    --card-foreground: oklch(0.15 0.01 264);
+
+    /* Popover */
+    --popover: oklch(1.00 0 0);
+    --popover-foreground: oklch(0.15 0.01 264);
+
+    /* Border */
+    --border: oklch(0.88 0.01 264);
+    --input: oklch(0.88 0.01 264);
+
+    /* Ring */
+    --ring: oklch(0.52 0.20 264);
+
+    /* Destructive */
+    --destructive: oklch(0.55 0.22 25);
+    --destructive-foreground: oklch(0.98 0.01 25);
+
+    /* Success */
+    --success: oklch(0.60 0.18 145);
+    --success-foreground: oklch(0.98 0.01 145);
+
+    /* Warning */
+    --warning: oklch(0.70 0.18 65);
+    --warning-foreground: oklch(0.15 0.01 65);
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    /* Royal Blue Primary - adjusted for dark mode */
+    --primary: oklch(0.60 0.22 264);
+    --primary-foreground: oklch(0.98 0.01 264);
+
+    /* Secondary */
+    --secondary: oklch(0.25 0.08 264);
+    --secondary-foreground: oklch(0.88 0.08 264);
+
+    /* Accent */
+    --accent: oklch(0.22 0.08 264);
+    --accent-foreground: oklch(0.88 0.08 264);
+
+    /* Muted */
+    --muted: oklch(0.20 0.02 264);
+    --muted-foreground: oklch(0.65 0.02 264);
+
+    /* Background - Dark */
+    --background: oklch(0.12 0.01 264);
+    --foreground: oklch(0.95 0.01 264);
+
+    /* Card */
+    --card: oklch(0.15 0.01 264);
+    --card-foreground: oklch(0.95 0.01 264);
+
+    /* Popover */
+    --popover: oklch(0.15 0.01 264);
+    --popover-foreground: oklch(0.95 0.01 264);
+
+    /* Border */
+    --border: oklch(0.25 0.02 264);
+    --input: oklch(0.25 0.02 264);
+
+    /* Ring */
+    --ring: oklch(0.60 0.22 264);
+
+    /* Destructive */
+    --destructive: oklch(0.60 0.24 25);
+    --destructive-foreground: oklch(0.98 0.01 25);
+
+    /* Success */
+    --success: oklch(0.65 0.20 145);
+    --success-foreground: oklch(0.98 0.01 145);
+
+    /* Warning */
+    --warning: oklch(0.75 0.20 65);
+    --warning-foreground: oklch(0.15 0.01 65);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Poppins', 'Roboto', system-ui, -apple-system, sans-serif;
+  }
+}

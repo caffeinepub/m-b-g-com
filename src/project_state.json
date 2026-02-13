@@ -1,0 +1,283 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "Build Version 3 of PakGovtJobsDaily.com as a government jobs listing website including a Jobs page with government-verified listings and “Apply” links pointing to official sources (reintroducing Jobs functionality).",
+  "architectural_notes": [
+    "Site theme: Royal Blue (#1D4ED8), White (#FFFFFF), Gray (#F3F4F6) with Poppins/Roboto; modern card-based UI with hover effects and rounded buttons.",
+    "Jobs page UX: filters (Department/Location/Job Type) + pagination at 10 items/page; Apply Now links point to official job sources.",
+    "SEO: use correct heading hierarchy (H1/H2/H3) across pages.",
+    "Jobs listings: “Apply Now” links must point to the official job source/website for that listing."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-multi-page-marketing-website-for-m-b-g-com-with-top-level-navigation-and-routes-for-home-services-about-and-contact",
+      "title": "Create a responsive multi-page marketing website for “M.B.G.com” with top-level navigation and routes for: Home, Services, About, and Contact.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-home-page-content-in-english-using-the-provided-copy-including-headline-short-intro-and-the-why-choose-us-bullet-list-secure-transactions-fast-delivery-verified-gmail-accounts-professional-customer-support-trusted-digital-services",
+      "title": "Implement the Home page content in English using the provided copy, including headline, short intro, and the “Why Choose Us?” bullet list (Secure Transactions, Fast Delivery, Verified Gmail Accounts, Professional Customer Support, Trusted Digital Services).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-services-page-content-in-english-using-the-provided-copy-and-service-list-bulk-gmail-account-sales-secure-account-transfer-fast-processing-reliable-payment-handling-customer-support-assistance-presented-in-a-structured-layout-cards-or-sections",
+      "title": "Implement the Services page content in English using the provided copy and service list (Bulk Gmail Account Sales, Secure Account Transfer, Fast Processing, Reliable Payment Handling, Customer Support Assistance), presented in a structured layout (cards or sections).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-about-page-content-in-english-using-the-provided-copy-explicitly-stating-the-founder-owner-name-meesam-bhatti-and-the-mission-values-described-integrity-transparency-customer-satisfaction-reliability-speed-professional-communication",
+      "title": "Implement the About page content in English using the provided copy, explicitly stating the founder/owner name “Meesam Bhatti” and the mission/values described (integrity, transparency, customer satisfaction, reliability, speed, professional communication).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-contact-page-with-the-provided-contact-details-and-clear-call-to-action-sections-for-email-and-whatsapp-ensure-the-email-address-is-clickable-mailto-link-and-the-whatsapp-number-is-presented-clearly-and-linked-if-feasible-via-a-wa-me-link",
+      "title": "Implement the Contact page with the provided contact details and clear call-to-action sections for email and WhatsApp; ensure the email address is clickable (mailto link) and the WhatsApp number is presented clearly (and linked if feasible via a wa.me link).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-one-coherent-distinctive-visual-theme-across-the-site-colors-typography-spacing-and-component-style-avoid-a-blue-purple-default-palette-choose-a-different-professional-scheme-suitable-for-a-digital-services-brand-and-use-it-consistently",
+      "title": "Apply one coherent, distinctive visual theme across the site (colors, typography, spacing, and component style). Avoid a blue/purple default palette; choose a different professional scheme suitable for a digital services brand and use it consistently.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-site-wide-footer-that-includes-business-name-m-b-g-com-owner-meesam-bhatti-and-the-primary-contact-email-and-whatsapp-number",
+      "title": "Add a site-wide footer that includes: business name “M.B.G.com”, owner “Meesam Bhatti”, and the primary contact email and WhatsApp number.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-all-user-facing-text-is-in-english-and-is-presented-cleanly-fix-obvious-formatting-issues-such-as-stray-characters-in-the-provided-website-line",
+      "title": "Ensure all user-facing text is in English and is presented cleanly (fix obvious formatting issues such as stray characters in the provided website line).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-basic-seo-friendly-metadata-for-the-app-shell-set-the-document-title-to-m-b-g-com-secure-digital-account-solutions-and-include-a-short-description-meta-tag-matching-the-site-s-positioning",
+      "title": "Add basic SEO-friendly metadata for the app shell: set the document title to “M.B.G.com — Secure Digital Account Solutions” and include a short description meta tag matching the site’s positioning.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-image-assets-logo-and-a-simple-hero-banner-graphic-to-the-frontend-as-static-files-under-frontend-public-assets-generated-and-render-them-in-the-ui-logo-in-header-footer-hero-graphic-on-home",
+      "title": "Add generated image assets (logo and a simple hero/banner graphic) to the frontend as static files under frontend/public/assets/generated and render them in the UI (logo in header/footer; hero graphic on Home).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-rebrand-the-site-from-m-b-g-com-to-pakgovtjobsdaily-com-across-the-header-footer-page-headings-and-general-copy-update-the-header-navigation-to-home-jobs-about-us-contact-us-privacy-policy",
+      "title": "Rebrand the site from “M.B.G.com” to “PakGovtJobsDaily.com” across the header, footer, page headings, and general copy; update the header navigation to: Home, Jobs, About Us, Contact Us, Privacy Policy.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-home-page-layout-and-content-for-pakgovtjobsdaily-com-including-hero-headline-subtext-a-primary-cta-button-that-navigates-to-the-jobs-page-an-icon-based-feature-highlights-section-verified-jobs-daily-updates-easy-contact-mobile-friendly-and-a-section-of-professional-job-cards-with-icons-and-an-apply-now-button-style",
+      "title": "Implement the Home page layout and content for PakGovtJobsDaily.com, including: hero headline/subtext, a primary CTA button that navigates to the Jobs page, an icon-based feature highlights section (Verified Jobs, Daily Updates, Easy Contact, Mobile Friendly), and a section of professional job cards with icons and an “Apply Now” button style.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-dedicated-jobs-page-that-displays-job-listings-in-card-view-with-icons-for-city-pin-last-date-calendar-and-job-type-briefcase-filter-controls-for-department-fpsc-ppsc-spsc-police-army-wapda-teaching-location-city-based-and-job-type-full-time-contract-and-pagination-at-10-jobs-per-page-apply-now-must-link-to-the-official-job-url-for-that-listing",
+      "title": "Create a dedicated Jobs page that displays job listings in card view with: icons for city (pin), last date (calendar), and job type (briefcase); filter controls for Department (FPSC, PPSC, SPSC, Police, Army, WAPDA, Teaching), Location (city-based), and Job Type (Full-time/Contract); and pagination at 10 jobs per page. “Apply Now” must link to the official job URL for that listing.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-about-us-page-to-match-the-pakgovtjobsdaily-com-content-and-layout-a-two-column-section-with-a-left-illustration-professional-office-working-people-and-right-side-text-describing-the-platform-and-mission-points-add-an-icon-highlights-section-for-verified-information-daily-updates-and-mobile-friendly",
+      "title": "Update the About Us page to match the PakGovtJobsDaily.com content and layout: a two-column section with a left illustration (professional office/working people) and right-side text describing the platform and mission points; add an icon highlights section for Verified Information, Daily Updates, and Mobile Friendly.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-contact-page-with-a-contact-us-page-containing-1-a-contact-form-with-fields-name-email-subject-message-and-a-submit-button-styled-in-royal-blue-with-hover-effects-and-2-a-sidebar-section-containing-the-provided-email-and-whatsapp-contact-details-keep-all-user-facing-text-in-english",
+      "title": "Replace the current Contact page with a Contact Us page containing: (1) a contact form with fields Name, Email, Subject, Message and a submit button styled in royal blue with hover effects; and (2) a sidebar section containing the provided email and WhatsApp contact details. Keep all user-facing text in English.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-privacy-policy-page-and-route-accessible-from-the-main-navigation-with-clean-english-placeholder-policy-text-no-external-links-required-and-seo-friendly-heading-structure-h1-multiple-h2-sections",
+      "title": "Add a Privacy Policy page and route accessible from the main navigation, with clean English placeholder policy text (no external links required) and SEO-friendly heading structure (H1 + multiple H2 sections).",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-the-specified-design-system-across-the-site-royal-blue-1d4ed8-as-the-primary-white-backgrounds-gray-f3f4f6-for-subtle-sections-rounded-buttons-and-shadowed-cards-update-typography-to-use-poppins-preferred-or-roboto-with-consistent-spacing-and-a-modern-professional-look",
+      "title": "Apply the specified design system across the site: royal blue (#1D4ED8) as the primary, white backgrounds, gray (#F3F4F6) for subtle sections, rounded buttons, and shadowed cards; update typography to use Poppins (preferred) or Roboto, with consistent spacing and a modern professional look.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-app-shell-seo-metadata-for-pakgovtjobsdaily-com-and-ensure-seo-friendly-headings-h1-h2-h3-are-used-appropriately-on-home-jobs-about-us-contact-us-and-privacy-policy-pages",
+      "title": "Update app-shell SEO metadata for PakGovtJobsDaily.com and ensure SEO-friendly headings (H1/H2/H3) are used appropriately on Home, Jobs, About Us, Contact Us, and Privacy Policy pages.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-jobs-page-from-the-pakgovtjobsdaily-com-version-2-website-by-deleting-or-disabling-the-jobs-route-so-it-is-no-longer-available-as-a-navigable-page",
+      "title": "Remove the Jobs page from the PakGovtJobsDaily.com Version 2 website by deleting (or disabling) the /jobs route so it is no longer available as a navigable page.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-site-navigation-to-remove-all-jobs-links-including-the-header-navigation-and-footer-quick-links-so-users-cannot-navigate-to-jobs-from-the-ui",
+      "title": "Update site navigation to remove all Jobs links, including the header navigation and footer quick links, so users cannot navigate to /jobs from the UI.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-latest-government-jobs-featured-job-cards-section-and-any-view-latest-jobs-view-all-jobs-call-to-action-buttons-on-the-home-page-that-navigate-to-jobs-and-adjust-the-home-page-layout-so-it-still-looks-complete-and-professional-without-job-listing-content",
+      "title": "Remove the 'Latest Government Jobs' / featured job cards section and any 'View Latest Jobs' / 'View All Jobs' call-to-action buttons on the Home page that navigate to /jobs, and adjust the Home page layout so it still looks complete and professional without job listing content.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-direct-navigation-to-jobs-is-handled-gracefully-for-example-show-a-simple-english-message-that-the-page-is-not-available-or-route-the-user-back-to-the-home-page-without-breaking-the-rest-of-the-site",
+      "title": "Ensure direct navigation to /jobs is handled gracefully (for example, show a simple English message that the page is not available, or route the user back to the Home page) without breaking the rest of the site.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-re-enable-the-jobs-route-so-it-renders-a-real-jobs-page-instead-of-redirecting-to-the-home-page",
+      "title": "Re-enable the /jobs route so it renders a real Jobs page instead of redirecting to the Home page.",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-jobs-navigation-link-back-into-the-site-wide-header-and-footer-quick-links-that-routes-to-jobs",
+      "title": "Add a “Jobs” navigation link back into the site-wide header and footer quick links that routes to /jobs.",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-jobs-page-ui-to-display-a-list-of-government-job-postings-in-a-professional-card-layout-where-each-posting-includes-an-apply-now-link-that-goes-to-that-job-s-official-application-source-website-url",
+      "title": "Implement the Jobs page UI to display a list of government job postings in a professional card layout, where each posting includes an “Apply Now” link that goes to that job’s official application/source website URL.",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-home-page-calls-to-action-if-needed-so-users-can-discover-and-navigate-to-the-jobs-page-from-the-home-page",
+      "title": "Update the Home page calls-to-action (if needed) so users can discover and navigate to the Jobs page from the Home page.",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-2",
+      "summary": "Create responsive multi-page website for PakGovtJobsDaily.com with header navigation: Home, Jobs, About Us, Contact Us, Privacy Policy; include footer with quick links/social/copyright.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement Home page: hero headline/subtext + CTA linking to Jobs, icon-based feature highlights, and professional job cards with hover effects and Apply Now buttons.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Implement Jobs page with filters (Department, Location, Job Type), job listing cards with icons, and pagination (10 jobs per page) with Apply Now links to official sources.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Implement About Us page with illustration + mission content and icon highlights (verified info, daily updates, mobile friendly).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Implement Contact Us page with contact form (Name, Email, Subject, Message) and sidebar contact details (support meesamali6829@gmail.com, WhatsApp +923263235409) plus optional social icons.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add Privacy Policy page accessible from the main navigation.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Apply the specified design system: Royal Blue (#1D4ED8), White (#FFFFFF), Gray (#F3F4F6) with Poppins/Roboto typography; modern professional look with shadows, rounded buttons, and responsive layout.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add SEO-friendly structure using proper H1/H2/H3 hierarchy across pages for better indexing and ad readiness.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "(Version 3) Add/restore a Jobs page and populate it with government job listings where each listing links to the official website/source for applying.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "PakGovtJobsDaily.com",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
